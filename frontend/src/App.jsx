@@ -2,7 +2,7 @@ import { useState, useEffect, useRef } from "react";
 import "./App.css";
 
 // Backend URL from env (Vite)
-const API_BASE_URL = import.meta.env.VITE_BACKEND_URL;
+const API_BASE_URL = import.meta.env.VITE_BACKEND_URL.replace(/\/$/, "");
 
 function App() {
   const [selectedFile, setSelectedFile] = useState(null);
